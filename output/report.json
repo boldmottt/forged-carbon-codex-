@@ -1,0 +1,35 @@
+{
+  "input_path": "/Users/ttobone/MySecondBrain/Projects/forged-carbon-vectorizer/input/forged_carbon_scan.png",
+  "output_path": "/Users/ttobone/MySecondBrain/Projects/forged-carbon-vectorizer/output",
+  "image_size": {
+    "width": 1122,
+    "height": 1402
+  },
+  "detected_chip_count": 973,
+  "accepted_chip_count": 300,
+  "rejected_small_region_count": 431,
+  "hatching_line_count": 4291,
+  "estimated_svg_path_count": 4891,
+  "parameters_used": {
+    "input": "/Users/ttobone/MySecondBrain/Projects/forged-carbon-vectorizer/input/forged_carbon_scan.png",
+    "output_dir": "/Users/ttobone/MySecondBrain/Projects/forged-carbon-vectorizer/output",
+    "min_area": 100.0,
+    "line_spacing": 6.0,
+    "line_width": 0.3,
+    "tone_levels": 3,
+    "simplify": 2.0,
+    "max_chips": 300,
+    "max_paths": 5000,
+    "min_line_length": 4.0,
+    "debug": true,
+    "orientation_method": "structure-tensor",
+    "segmentation_mode": "edges",
+    "invert": false,
+    "scale": 1.0,
+    "hatch_curve": 0.38,
+    "hatch_curve_frequency": 1.15
+  },
+  "warnings": [
+    "Accepted chip count exceeded max_chips; kept largest 300 of 542."
+  ]
+}
